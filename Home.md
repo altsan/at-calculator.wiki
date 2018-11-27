@@ -6,7 +6,12 @@ I developed this program because I have long been frustrated by the lack of such
 
 I found the sample calculator applet in the Qt4 example code, which struck me as a promising start.  So I sat down and began modifying and extending it until it resembled the kind of tool I wanted.
 
-AT Calculator is open source software licensed under the modified (3-clause) BSD license.
+The calculator supports four display modes: 
+* Standard (basic calculator functions)
+* Scientific (standard plus a basic set of algebraic and trigonometric functions)
+* Programming (standard plus bit-manipulation functions)
+* All (all of the above)
 
-![Screenshot (OS/2 version)](https://github.com/altsan/at-calculator/releases/download/v0.1.0/calc_os2_01.png)
-![Screenshot (Windows version)](https://github.com/altsan/at-calculator/releases/download/v0.1.0/calc_win32_01.png)
+It supports either decimal or hexadecimal input (whichever is active, the other notation will be displayed in an information field underneath the entry field). Note that, in hexadecimal mode, floating-point (fractional) numbers are not supported, and negative numbers will be represented in twos-complement notation (up to 64-bit width).
+
+AT Calculator is open source software licensed under the modified (3-clause) BSD license.
