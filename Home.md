@@ -14,6 +14,8 @@ The calculator supports four display modes:
 
 It supports either decimal or hexadecimal input (whichever is active, the other notation will be displayed in an information field underneath the entry field). Note that, in hexadecimal mode, floating-point (fractional) numbers are not supported, and negative numbers will be represented in twos-complement notation (up to 64-bit width).
 
+The window (including all of its controls) is fully resizable, and the fonts can be customized. This makes AT Calculator useful for touch-screen systems, as well as (potentially) for the visually impaired.
+
 AT Calculator is open source software licensed under the modified (3-clause) BSD license.
 
 ### Screenshots ###
