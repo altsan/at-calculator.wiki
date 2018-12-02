@@ -27,4 +27,4 @@ This image shows the OS/2 version in Programming view. (The button colours can b
 #### Windows ####
 ![Windows screenshot](https://raw.githubusercontent.com/wiki/altsan/at-calculator/images/calc_win32_01.png)
 
-This image shows the Win32 version (running under Windows 7) with All controls visible. 
+This image shows the Win32 version (running under Windows 7), in hexadecimal input mode with all controls visible. 
